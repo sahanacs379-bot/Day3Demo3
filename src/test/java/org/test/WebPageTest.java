@@ -16,7 +16,7 @@ public class WebPageTest {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         Thread.sleep(2000);
-        driver.get("");
+        driver.get("https://sahanacs379-bot.github.io/Day2Demo3/\n");
     }
 
     @Test
